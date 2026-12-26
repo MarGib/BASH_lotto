@@ -1,7 +1,8 @@
 #!/bin/bash
 
 echo "Podaj 6 Twoich liczb :"
-read $1 $2 $3 $4 $5 $6;
+read -r -a liczby;
+set -- "${liczby[@]}";
 echo "";
 echo " Twoje liczby to : "$1 $2 $3 $4 $5 $6;
 echo "";
